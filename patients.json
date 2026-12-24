@@ -1,0 +1,32 @@
+[
+  {
+    "id": "P001",
+    "name": "Avery Morgan",
+    "city": "Portland",
+    "age": 34,
+    "gender": "female",
+    "height_cm": 165,
+    "weight_kg": 62,
+    "condition": "Routine checkup"
+  },
+  {
+    "id": "P002",
+    "name": "Jordan Lee",
+    "city": "Denver",
+    "age": 52,
+    "gender": "male",
+    "height_cm": 178,
+    "weight_kg": 81,
+    "condition": "Seasonal allergies"
+  },
+  {
+    "id": "P003",
+    "name": "Casey Patel",
+    "city": "Austin",
+    "age": 27,
+    "gender": "female",
+    "height_cm": 170,
+    "weight_kg": 68,
+    "condition": "Routine checkup"
+  }
+]
